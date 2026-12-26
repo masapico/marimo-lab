@@ -1,0 +1,10 @@
+[project]
+name = "marimo-lab"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "altair>=6.4.0",
+    "marimo>=0.26.1",
+    "nbformat>=5.11.1",
+    "polars>=2.2.0",
+]
